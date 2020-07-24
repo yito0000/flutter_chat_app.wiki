@@ -1,6 +1,6 @@
 # Flutterとは
 ## 概要
-FlutterはGoogleが開発したMobile/Web/Desktop向けのネイティブアプリを開発するためのUIUIツールキットです
+FlutterはGoogleが開発したMobile/Web/Desktop向けのネイティブアプリを開発するためのUIツールキットです
 
 ## 特徴
 - ホットリロード
